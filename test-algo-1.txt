@@ -1,0 +1,7 @@
+Algorithme test
+Début
+    a ← 10
+    b ← 20
+    c ← a + b
+    Ecrire(c)
+Fin
